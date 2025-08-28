@@ -1,0 +1,17 @@
+requests
+starlette
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-ollama
+langchain-community
+tavily-python
+chromadb
+pydantic
+python-dotenv
+redis
+httpx
+
+# pip install chromadb[default] sentence-transformers redis
+
